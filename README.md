@@ -20,4 +20,5 @@ chmod +x linprivcheck.sh
 ./linprivcheck.sh
 ```
 
-![Uploading example 2.gif…]()
+
+![example 2](https://github.com/user-attachments/assets/9161163f-b4e8-467f-8446-8527611f513b)
