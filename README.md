@@ -15,7 +15,9 @@ A lightweight Linux Privilege Escalation Enumeration Script designed for penetra
 ## 🚀 Usage
 
 ```bash
-wget 
+wget https://raw.githubusercontent.com/vivek-kr-pandit/LinPrivCheck/refs/heads/main/linprivcheck.sh
 chmod +x linprivcheck.sh
 ./linprivcheck.sh
 ```
+
+![Uploading example 2.gif…]()
